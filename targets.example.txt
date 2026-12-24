@@ -1,0 +1,6 @@
+# One host per line. '#' starts a comment. Use host:port to override the default (443).
+# Copy to targets.txt and list the hosts you are responsible for.
+
+example.com
+www.example.com
+# api.example.com:8443

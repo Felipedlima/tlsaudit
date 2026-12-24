@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tlsaudit"
+version = "0.3.0"
+description = "TLS/HTTPS hygiene checks for a list of hosts"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Felipe de Lima" }]
+keywords = ["tls", "ssl", "security", "https", "certificates"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tlsaudit = "tlsaudit.cli:main"
+
+[project.urls]
+Source = "https://github.com/Felipedlima/tlsaudit"
+
+[tool.setuptools.packages.find]
+include = ["tlsaudit*"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
